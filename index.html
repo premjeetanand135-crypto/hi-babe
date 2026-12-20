@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Reeti ji ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #31204d, #080b19 75%);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    overflow: hidden;
+}
+
+.card {
+    width: 90%;
+    max-width: 380px;
+    padding: 40px 25px;
+    text-align: center;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 28px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 40px #c026f055;
+    animation: appear 1s ease;
+    z-index: 2;
+}
+
+.heart {
+    font-size: 65px;
+    animation: heartbeat 1.2s infinite;
+}
+
+h1 {
+    margin: 20px 0 12px;
+    color: #ff9bcf;
+    font-size: 34px;
+}
+
+p {
+    color: #e5d5ed;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+button {
+    margin-top: 28px;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg,#ec4899,#a855f7);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ec489977;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+#message {
+    display: none;
+    margin-top: 22px;
+    color: #ffb6dc;
+    font-size: 18px;
+    line-height: 1.6;
+    animation: appear 0.6s ease;
+}
+
+.sparkle {
+    position: absolute;
+    color: #ff9bcf;
+    animation: float 5s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.2); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    from {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+    20% { opacity: 1; }
+    to {
+        transform: translateY(-10vh);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="heart">💗</div>
+
+    <h1>Hii Reeti ji❤️</h1>
+
+    <p>
+        Someone has a little surprise<br>
+        waiting just for you...
+    </p>
+
+    <button onclick="showMessage()">
+        Open Your Surprise ✨
+    </button>
+
+    <div id="message">
+        You're special, Reeti ji. ❤️
+        <br><br>
+        Keep smiling always! 🥹💕
+    </div>
+
+</div>
+
+<script>
+
+function showMessage() {
+    document.getElementById("message").style.display = "block";
+}
+
+for (let i = 0; i < 18; i++) {
+
+    let star = document.createElement("div");
+
+    star.className = "sparkle";
+    star.innerHTML = "✦";
+
+    star.style.left = Math.random() * 100 + "vw";
+    star.style.animationDelay = Math.random() * 5 + "s";
+    star.style.fontSize = "15px";
+
+    document.body.appendChild(star);
+}
+
+</script>
+
+</body>
+</html>
